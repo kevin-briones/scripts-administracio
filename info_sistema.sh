@@ -1,5 +1,5 @@
 #!/bin/bash
-echo "=== INFORMACIÓ DE LA MÀQUINA (Propietari) ==="
+echo "=== INFORMACIÓ DE LA MÀQUINA (Propietari i Company) ==="
 hostname
 uname -a
 echo "=== ÚS DE DISC DE LA PARTICIÓ ==="
